@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap site</title>
+<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&display=swap');
+</style>
+</head>
+<body>
+
+
+<div id="hero" class="">
+    <!--navbar section-->
+    <nav class="navbar navbar-expand-sm navbar-dark bg-black fixed-top py-0 px-3 px-sm-4">
+        <div class="container-fluid  pt-2">
+            <div class="d-flex mx-sm-auto">
+                <ul class="navbar-nav d-none d-sm-flex ">
+                    <li class="nav-item px-3 px-md-4"><a class="nav-link text-white p-0" href="#">Home</a></li>
+                    <li class="nav-item px-3 px-md-4"><a class="nav-link text-white p-0" href="#about-container">About Us</a></li>
+                </ul>
+            <a class="navbar-brand text-white p-0 mx-md-5 " href="#" >
+                <img class="navbar-logo" src="assets\am-high-resolution-logo-transparent.png">
+            </a>
+                <ul class="navbar-nav d-none d-sm-flex ">
+                    <li class="nav-item px-3 px-md-4"><a class="nav-link text-white p-0" href="#artworks">Artworks</a></li>
+                    <li class="nav-item px-3 px-md-4"><a class="nav-link text-white p-0" href="#contact-section">Contact Us</a></li>
+                </ul>
+            </div>
+     <!--collapsible / hamburger menu button xs screen only-->   
+            <button class="navbar-toggler position-absolute end-0 d-sm-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    <!-- COLLAPSIBLE MENU (Visible only on xs screens) -->
+        <div class="collapse navbar-collapse text-center  d-sm-none" id="navbarMenu">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link text-white d-sm-none" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link text-white d-sm-none" href="#about-container">About Us</a></li>
+                <li class="nav-item"><a class="nav-link text-white d-sm-none" href="#artworks">Artworks</a></li>
+                <li class="nav-item"><a class="nav-link text-white d-sm-none" href="#contact-section">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class=" text-center text-white">
+        <h1 class="display-1">Art Memo</h1>
+        <h2 class="display-2">Lamps & Crafts</h2>
+        <p class="">“Because memories deserve more than a frame—they deserve to glow.”</p>
+        <button class="btn my-3"><a href="#contact-section" class="btn px-3 contact-btn">Inquire Now</a></button>
+    </div>
+
+</div> 
+
+    
+<!-- about us section -->
+<div id="about-container" class="my-lg-5">
+    <h2 class= "text-center my-3">~ About Us ~</h2>
+    <div id="about" class="container w-80 d-sm-flex  h-100 p-3 p-lg-5">
+    
+    <div class="col-12 col-md-6">
+        <h3>Art Memo</h3>
+        <p>We started our journey in 2020 with a simple idea: to turn ordinary photos into extraordinary keepsakes.
+         What began as a small passion project soon grew into a creative 
+        brand dedicated to transforming your most treasured memories into glowing works of art.
+        Whether as a heartfelt gift, a personalized souvenir, 
+        or a unique piece of decor, our lamps are made to keep your stories alive—illuminating them with 
+        warmth, beauty, and love.</p>
+ 
+        <p>At Art Memo, we believe light has the power to connect people, spark joy, and preserve stories. 
+        Let us craft a lamp that doesn’t just brighten a room—it keeps your memories glowing for years to come.</p>
+        <div>
+            <p>We do</p>
+            <ul>
+                <li>Photo Lamp</li>
+                <li>Name Engraving</li>
+                <li>Wood Designs</li>
+                <li>Tote bag design</li>          
+            </ul>
+            <div class="text-center text-md-end"><button class="btn btn-dark px-3 mt-3"><a class="btn text-white p-0" href="#contact-section">Contact Us</a></button></div>
+        </div>
+    </div>
+     <div class="design-section w-50 d-none d-sm-block">
+           
+            <div class="polaroid-container ">
+                <div class="polaroid-item">
+                    <img src="assets\15.jpg" alt="Name engraving picture" class="polaroid-img">
+                    <div class="polaroid-caption">Name Engraving</div>
+                </div>
+                <div class="polaroid-item">
+                    <img src="assets\10.jpg" alt="Photo lamps picture" class="polaroid-img">
+                    <div class="polaroid-caption">Photo Lamps</div>
+                </div>
+                <div class="polaroid-item d-md-none d-lg-block">
+                    <img src="assets\test3.jpg" alt="Wood designs" class="polaroid-img">
+                    <div class="polaroid-caption">Wood Designs</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+
+
+<!--artwork sample section-->
+<div id="artworks" class="container bg-dark my-5 p-5 w-100 w-lg-85  ">
+    <div class="text-white text-center mb-5">
+        <h2>Our Featured Works</h2>
+        <p class="fs-3">-Made with Love & Glow-</p>
+    </div>
+    <div class="row gap-3 gap-md-0">
+        <div class="d-none d-md-block col-md-4"><img src="assets/1.jpg" class="bg-white "></div>
+        <div class="col-12 col-md-4"><img src="assets/5.jpg" class="bg-white"></div>
+        <div class="col-12 col-md-4"><img src="assets/3.jpg" class="bg-white"></div>   
+    </div>
+    <div class="row d-flex align-items-center py-2 gap-3 gap-md-0">
+        <div class="col-12 col-md-4"><img src="assets/4.jpg" class="bg-white"></div>
+        <div class="col-12 col-md-4"><img src="assets/7.jpg" class="bg-white rounded"></div>
+        <div class="col-12 col-md-4"><img src="assets/6.jpg" class="bg-white"></div>     
+    </div>
+    <div class="row d-none d-sm-flex">
+        <div class="col-12 col-md-4"><img src="assets/2.jpg" class="bg-white"></div>
+        <div class="col-12 col-md-4"><img src="assets/8.jpg" class="bg-white"></div>
+        <div class="col-12 col-md-4"><img src="assets/9.jpg" class="bg-white"></div>    
+    </div>
+</div>
+
+<!--free gift section-->
+<div class="my-5">
+    <h2 class="text-center my-3">~ Our Gift To You ~</h2>
+    <div id="service" class="container d-md-flex px-5 px-sm-0">
+    
+        <div class="d-flex flex-column align-items-center shadow rounded-2 bg-white my-4 mx-sm-3 p-4 p-md-3 text-center">
+            <img src="assets\free-shipping.png">
+            <p>Free Shipping</p>
+        </div>
+        <div class="d-flex flex-column align-items-center shadow bg-white rounded-2 my-4 mx-sm-3 p-4 p-md-3 text-center">
+            <img src="assets\commerce.png">
+            <p>Free Imported Wooden Base</p>
+        </div>
+        <div class="d-flex flex-column align-items-center shadow bg-white rounded-2 my-4 mx-sm-3 p-4 p-md-3 text-center">
+            <img src="assets\signature.png">
+            <p>Free Engraving In Lamps</p>
+        </div>
+    </div>
+</div>
+
+<!--This is the contact us section-->
+<div id="contact-section" class="bg-black p-4 mt-5"> 
+    <h2 class="text-center text-white mb-md-5">~ Contact Us ~</h2>
+    <div class="container mw-75 d-flex flex-row gap-4 mx-lg-auto ">             
+        <div class="container container-fluid-md text-white p-0">
+        <!-- form -->
+            <form class="align-items-center p-0 p-lg-5 m-md-3">
+                <div class="mb-3 mt-3 ">
+                    <label for="email" class="form-label">Name:</label>
+                    <input type="text" class="form-control" id="name" placeholder="Enter Name" name="name">
+                </div>
+                <div class="mb-3 mt-3 ">
+                    <label for="email" class="form-label">Email:</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter email" name="email required">
+                </div>
+                <div class="mb-3 mt-3">
+                    <label for="comment">Inquiries:</label>
+                    <textarea class="form-control" rows="5" id="comment" name="text"></textarea>
+                </div>
+                <button type="submit" class="btn btn-dark mx-auto d-block my-4 px-5">Submit</button>
+            </form> <!-- form -->
+
+            <!-- this only shows in mobile screen-->
+            <div class="container-fluid d-block d-md-none p-0">   
+                <p class="px-3"><i class="bi bi-telephone-fill"></i>  09534005110</p>
+                <p class="px-3"><i class="bi bi-telegram"></i><a class="text-white" href="#"> @artmemo</a></p>
+                <p class="px-3"><i class="bi bi-messenger"></i><a class="text-white" href="#">  https://m.me/Artmemo</a></p>
+                <p class="px-3"><i class="bi bi-geo-alt-fill"></i> 2/F, GCI Building, 704 Rizal Ave Ext, Quezon, 1403 Metro Manila</p>     
+            </div>
+        </div>
+       
+    <!--map container-->
+        <div class="container d-none d-md-block bg-white p-3 rounded">
+            <div>
+                <p class="text-center fs-3"><i class="bi bi-geo-alt-fill"></i> Visit Our Store</p>
+                <p class="text-center">2/F, GCI Building, 704 Rizal Ave Ext, Quezon City, 1403 Metro Manila</p>
+            </div>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d123504.27266564668!2d120.97999282876083!3d14.683810684167325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397ba0942ef7375%3A0x4a9a32d9fe083d40!2sQuezon%20City%2C%20Metro%20Manila!5e0!3m2!1sen!2sph!4v1761836476308!5m2!1sen!2sph" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"> 
+                </iframe>
+            </div>
+            <div class="d-flex flex-column flex-xxl-row pt-4 ms-md-4">
+                <p class="pe-3"><i class="bi bi-telephone-fill"></i>  09534005110</p>
+                <p class="pe-3"><i class="bi bi-messenger"></i><a class="text-black" href="#">  https://m.me/Artmemo</a></p>
+                <p class="pe-3"><i class="bi bi-telegram"></i><a class="text-black" href="#"> @artmemo</a></p>
+            </div>
+        </div>   
+    </div>  
+</div>
+
+
+<!--footer section-->
+<footer class="container-fluid bg-dark text-white p-0">
+     <div class="d-md-flex justify-content-center p-3 text-center">
+        <h3 class="m-4 ">Visit Us Also On...</h3>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-tiktok"></i></a>
+    </div>
+    <div class="d-sm-flex justify-content-between p-3">        
+        <p class="m-0">©2025 ArtMemo.All Rights Reserved.</p>
+        <div class="d-flex flex-row">
+            <a class="mt-0 mx-2" href="#">Privacy Policy</a>
+            <a class="mt-0 mx-2 mx-sm-3" href="#">Terms of Service</a> 
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
